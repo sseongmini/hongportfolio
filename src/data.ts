@@ -206,6 +206,11 @@ export const EDUCATION_DATA: EducationItem[] = [
 
 export const CERTIFICATES_DATA: CertificateItem[] = [
   {
+    date: "2026.08",
+    name: "정보보안기사",
+    issuer: "한국방송통신전파진흥원"
+  },
+  {
     date: "2021.09",
     name: "디지털포렌식 전문가 2급",
     issuer: "(사)한국포렌식학회"

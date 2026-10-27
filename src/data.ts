@@ -64,6 +64,19 @@ export const SKILLS_DATA: SkillCategory[] = [
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
+    period: "2026.09 ~ 현재",
+    company: "(주)플레인비트",
+    role: "디지털포렌식팀 · 선임연구원",
+    description: "기업 내부조사·소송 대응을 위한 디지털포렌식 증거 분석 및 침해사고 대응(DFIR) 수행",
+    details: [
+      "기술·영업비밀 유출, 내부 부정, 퇴사자 등 기업 내부조사 사건 대상 PC·모바일 사용자 행위 분석 및 유출 경로 규명",
+      "모바일·디스크·네트워크·데이터베이스 포렌식 기반 삭제 데이터 복구 및 증거능력 확보를 위한 사건 유형별 분석 보고서 작성",
+      "공공·민간 침해사고 현장 대응 및 사고 원인·내부 전파 경로 분석을 통한 재발 방지 대책 수립",
+      "랜섬웨어·APT 등 침해 시스템 대상 아티팩트 기반 공격 타임라인 재구성 및 IoC 추출·악성코드 분석을 통한 공격자 행위(TTPs) 규명"
+    ],
+    techs: ["Digital Forensics", "DFIR", "Incident Response", "Artifact Analysis", "Malware Analysis"]
+  },
+  {
     period: "2024.06 ~ 2026.06",
     company: "(재)한국저작권보호원",
     role: "저작권범죄분석팀 · 4급 선임",
